@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>formularios html</h2>
+    <!-- primeiro formulario e atributos de formularios-->
+    <form action="register.php" method="post">
+      <div>
+        <label>Nome: </label>
+        <input type="text" />
+      </div>
+      <!--atributo name e atributo label/for-->
+      <div>
+        <label for="age">Idade:</label>
+        <input type="text" name="age" />
+      </div>
+      <!-- select-->
+      <div>
+        <label for="job">Selecione a sua profissão</label>
+        <select name="job">
+          <option value="programador">Programador</option>
+          <option value="eletricista">Eletricista</option>
+          <option value="encanador">Encanador</option>
+        </select>
+      </div>
+      <!-- atributo selected-->
+      <div>
+        <label for="contrato">Voce leu os termos do contrato?</label>
+        <select name="contrato">
+          <option value="sim">Sim</option>
+          <option value="nao" selected>Não</option>
+        </select>
+      </div>
+      <!-- multiplas opcoes-->
+      <div>
+        <label for="itens">Selecione os itens desejados: </label>
+        <select name="itens" multiple>
+          <option value="pera">Pêra</option>
+          <option value="maca">Maçã</option>
+          <option value="arroz">Arroz</option>
+        </select>
+      </div>
+      <!-- textarea-->
+      <div>
+        <label for="comment">Escreva abaixo oque você achou do post:</label>
+        <textarea name="comment"></textarea>
+      </div>
+      <!-- fieldset e legend-->
+      <fieldset>
+        <legend>Preencha suas informações:</legend>
+        <label for="firstname">Nome:</label>
+        <input type="text" name="firstname" />
+        <label for="lastname">Sobrenome:</label>
+        <input type="text" name="lastname" />
+      </fieldset>
+      <!-- datalist-->
+      <div>
+        <label for="sabor">Escolha o sabor:</label>
+        <input type="text" list="sabores" name="sabor" />
+        <datalist id="sabores">
+          <option value="Cereja"></option>
+          <option value="Morango"></option>
+          <option value="Chocolate"></option>
+        </datalist>
+      </div>
+      <!-- password-->
+      <div>
+        <label for="password">Digite a sua senha:</label>
+        <input type="password" name="password" />
+      </div>
+      <!-- input radio-->
+      <div>
+        <label for="car_model">Escolha o modelo do seu carro:</label>
+        <div class="radio">
+          <input type="radio" value="BMW" name="car_model" />
+          <label for="BMW">BMW</label>
+        </div>
+        <div class="radio">
+          <input type="radio" value="corolla" name="car_model" />
+          <label for="corolla">Corolla</label>
+        </div>
+        <div class="radio">
+          <input type="radio" value="hilux" name="car_model" />
+          <label for="hilux">Hilux</label>
+        </div>
+      </div>
+      <!-- input checkbox-->
+      <div>
+        <label for="optional">Opcionais do carro:</label>
+        <div class="radio">
+          <input type="checkbox" name="optionals[]" value="big_tires" />
+          <label for="bir_tires">Pneus Grandes</label>
+        </div>
+        <div class="radio">
+          <input type="checkbox" name="optionals[]" value="turbo_engine" />
+          <label for="turbo_engine">Motor Turbo</label>
+        </div>
+        <div class="radio">
+          <input type="checkbox" name="optionals[]" value="hibrido" />
+          <label for="hibrido">Híbrido</label>
+        </div>
+      </div>
+      <!--datas-->
+      <div>
+        <label for="birthday">Data de nascimento</label>
+        <input type="date" name="birthday" />
+      </div>
+      <!-- arquivos-->
+      <div>
+        <label for="image">Insira sua imagem:</label>
+        <input type="file" name="image" />
+      </div>
+      <!-- input numeros-->
+      <div>
+        <label for="salario">Quanto você ganha atualmente?</label>
+        <input type="number" name="salario" />
+      </div>
+      <!-- input email-->
+      <div>
+        <label for="email">Digite seu email:</label>
+        <input type="email" name="email" />
+      </div>
+      <!-- value-->
+      <div>
+        <label for="value">Digite algum valor:</label>
+        <input type="text" name="value" value="O meu valor é esse!" />
+      </div>
+      <!-- disabled-->
+      <div>
+        <p>Tente mudar o valor:</p>
+        <input type="text" value="Não precisa preencher" disabled />
+      </div>
+      <!-- placeholder-->
+       <div>
+        <label for="emprego">Digite sua profissão:</label>
+        <input type="text" name="emprego" placeholder="No que voce esta trabalhando?">
+       </div>
+       <!-- atributo required-->
+        <div> 
+          <label for="birthyear">Ano de nascimento:</label>
+          <input type="text" placeholder="Digite o ano em que você nasceu" required>
+        </div>
+      <!-- botao reset-->
+      <input type="reset" value="Limpar" />
+      <!--envio de form-->
+      <input type="submit" value="Enviar" />
+    </form>
+  </body>
+</html>

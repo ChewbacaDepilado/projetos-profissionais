@@ -1,0 +1,17 @@
+queryslector('div#msg') -> seleciona algum paragrafo identificado por id
+	(se for por classe, se usa '.')
+
+
+condiçoe múltiplas
+	switch(expressão( {
+	case valor 1:
+	
+	break
+	}
+usas-se sempre o break no final
+
+
+localizar uma posição em uma array =>
+	let num = [1,4,6,7,8]
+	num.indexOf(7)
+	O Of deve ser maiusculo

@@ -1,0 +1,148 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;;
+    min-height: 125vh;
+    margin: 0;
+    align-items: flex-start;
+    background-color: white;
+}
+
+.principal{
+    background-color: #F2F4F7;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.top{
+    display: flex;
+}
+
+.titulo-p{
+    font-family: helvetica;
+    font-size: 28px;
+    height: 32px;
+    width: 500px;
+    margin: 0;
+    margin-top: -5;
+    margin-left: 28px;
+}
+
+.formulario{
+
+   background-color: white;
+   max-height: 330px;
+   min-width: 375px;
+   margin-left: 210px;
+   margin-top: 120px;
+   padding: 10px;
+   padding-top: 5px;
+   border-radius: 8px;
+   box-shadow: -5px 0 10px rgba(0, 0, 0, 0.1),
+   5px 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+.cabecalho{
+    display: flex;
+    flex-direction: column;
+    
+    max-width: 400px;
+    width: 100%;
+    margin-left: 211px;
+    margin-top: 116px;
+}
+
+img{
+    display: block;
+    margin: 0;
+    max-width: 320px;
+    height: auto;
+    margin-top: 40px;
+    margin-bottom: -5;
+    
+}
+
+.input{
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    
+}
+
+.rodape{
+    margin-left: 600px;
+    font-family: helvetica;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+
+    
+}
+.formulario input, .formulario a{
+    display: block;
+    align-content: center;
+    
+  
+}
+a, .botao{
+    text-align: center;
+}
+
+.email, .senha{
+    padding: 15px;
+    width: 335px;
+    margin-top: 10px;
+    margin: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    font-family: helvetica;
+    font-size: 17px;
+    
+    border: 1px solid #DDDFE2;
+    border-radius: 7px;
+}
+.botao{
+    border-radius: 8px;
+    padding: 15px;
+    font: helvetica;
+    font-weight: bold;
+    font-size: 20px;
+    color: white;
+    background-color: #0866FF;
+    border-color:#FFFFFF;
+    padding-left: 150px;
+    padding-right:150px;
+    margin-left: 5px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    width: 368px;
+    border: none;
+}
+
+a{
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color:#0866FF;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #d7d6d6;
+    padding-bottom: 20px;
+}
+
+.novaconta{
+    background-color: #36A420;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px;
+    border-radius: 7px;
+    border: none;
+    margin-left: 100px;
+}

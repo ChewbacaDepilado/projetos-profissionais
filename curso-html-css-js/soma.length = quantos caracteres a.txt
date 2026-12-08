@@ -1,0 +1,67 @@
+//soma.length => quantos caracteres a string tem
+//soma.toUpperCase() => tudo para MAIUSCULA
+//soma.toLowerCase() => tudo para minuscula
+//number + number = adiçao
+//string + string = concatenação
+//string(n) para passar numero pra string
+
+formatando números:
+var n1 = 1545.5
+n1.toFixed(2) = 1545.50
+n1.toFixed(2).replace('.', ',')
+n1.toLocaleString('pr-BR', {style: 'currency', currency: 'BRL'}) => formata para moeda real
+
+operadores:
+5+2= 7
+5-2= 3
+5*2 = 10
+5/2= 2.5
+5%2 = 1 => resto da divisão inteira
+5**2 = 25 => potencia
+-> ordem de precedência: <-
+()
+**
+*/%
++-
+
+simplificando atribuição:
+f = f+5  -> f+=5
+
+operadores pt2.
+operadores relacionais ->
+
+<
+>
+<=
+>=
+==
+!=
+
+operadores relacionais de identidade ->
+5=='5'-> mesmo numero mas de tipos diferentes(True)
+5==='5' -> (false)
+
+operadores lógicos ->
+! negação -> não
+&& conjunção -> E
+|| disjunção -> ou
+
+!true == false  ->   
+!false == true  ->   
+
+true && true == true
+true && false == false
+false && true == false
+false && fase == false
+
+true || true = true
+true || false == true
+false || true == true
+false || false == false
+
+a > b && b % 2 == 0 -> primeiro resolver operadores aritimeticos, depois relacionais e depois logicos
+(se tiver não, E e ou na mesma frase, primeiro NAO depois E e depois OU
+
+operadore ternários:
+? : -> teste ? true : false
+

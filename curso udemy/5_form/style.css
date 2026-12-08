@@ -1,0 +1,20 @@
+body{
+    padding-bottom: 500px;
+}
+
+div{
+    margin-bottom: 10px;
+}
+
+div label, div input{
+    display: block;
+}
+
+div label{
+    position: relative;
+    /* top: 20px; */
+}
+
+.radio label, .radio input{
+    display: inline-block;
+}

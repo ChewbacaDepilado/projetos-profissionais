@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caçador_de_estrangeiros</title>
+    <style>
+        body{
+            font: normal 18pt Arial;
+            background-color: rgb(36, 36, 36)
+            
+        } 
+        input{
+            font: normal 18pt Arial;
+            width: 100px
+        }
+        input#chec {
+            background-color: rgb(153, 16, 1);
+        }
+        div{
+            background-color: chocolate;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sistema de cambagem ilegal</h1>
+    Diga o país que voce nasceu: <input type="text" name="nac" id="nac">
+    <input id= 'chec' type="button" value="verificar" onclick="checar()">
+    <div id="res">
+
+    </div>
+    <script>
+        function checar() {
+            var nasc = window.document.getElementById ('nac');
+            var res = window.document.getElementById ('res');
+            var pais = nasc.value.toLowerCase();
+            res.innerHTML = `<p>o pais que voce nasceu é: ${pais}!<p/>`;
+            if (pais == 'brasil') {
+            res.innerHTML += '<p>voce é brasileiro!!<p/>';
+            }
+            else {
+                res.innerHTML += '<p> voce é um estrangeiro ilegal!!</p>';
+            } 
+                
+                
+        }
+    </script>
+</body>
+</html>
